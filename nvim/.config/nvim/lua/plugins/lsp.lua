@@ -76,6 +76,7 @@ return {
             vim.lsp.enable("ty")
             vim.lsp.enable("robotcode")
             vim.lsp.enable("ruff")
+            vim.lsp.enable("yamlls")
         end,
     },
 }
